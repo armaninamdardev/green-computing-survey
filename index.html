@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Green Computing Practices Survey | Sustainable IT Research</title>
+    <meta name="description" content="College research project exploring green computing practices and sustainable IT solutions" />
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-leaf"></i>
+                <span>Green Computing</span>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#impact" class="nav-link">Impact</a></li>
+                <li><a href="#survey" class="nav-link">Survey</a></li>
+                <li><a href="#results" class="nav-link">Results</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <div class="floating-elements">
+                <div class="floating-icon" style="--delay: 0s; --duration: 8s;"><i class="fas fa-leaf"></i></div>
+                <div class="floating-icon" style="--delay: 1s; --duration: 10s;"><i class="fas fa-recycle"></i></div>
+                <div class="floating-icon" style="--delay: 2s; --duration: 9s;"><i class="fas fa-solar-panel"></i></div>
+                <div class="floating-icon" style="--delay: 3s; --duration: 11s;"><i class="fas fa-laptop-code"></i></div>
+                <div class="floating-icon" style="--delay: 4s; --duration: 7s;"><i class="fas fa-tree"></i></div>
+            </div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text" data-aos="fade-up" data-aos-duration="1000">
+                <h1 class="hero-title">
+                    Green Computing
+                    <span class="highlight">Practices Survey</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Join us in exploring sustainable IT practices and their impact on our environment. 
+                    Your participation helps shape the future of eco-friendly technology.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#survey" class="btn btn-primary">
+                        <i class="fas fa-clipboard-list"></i>
+                        Take Survey
+                    </a>
+                    <a href="#about" class="btn btn-secondary">
+                        <i class="fas fa-info-circle"></i>
+                        Learn More
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                        <i class="fas fa-users"></i>
+                        <div class="stat-content">
+                            <span class="stat-number" id="participantCount">0</span>
+                            <span class="stat-label">Participants</span>
+                        </div>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                        <i class="fas fa-seedling"></i>
+                        <div class="stat-content">
+                            <span class="stat-number">30%</span>
+                            <span class="stat-label">CO₂ Reduction</span>
+                        </div>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+                        <i class="fas fa-chart-line"></i>
+                        <div class="stat-content">
+                            <span class="stat-number">45%</span>
+                            <span class="stat-label">Energy Savings</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll to explore</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">What is Green Computing?</h2>
+                <p class="section-subtitle">Understanding sustainable technology practices for a better tomorrow</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Environmentally Responsible</h3>
+                    <p>The study and practice of designing, manufacturing, using, and disposing of computers, servers, and associated devices efficiently with minimal environmental impact.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Energy Efficient</h3>
+                    <p>Reducing energy consumption through power management, efficient hardware design, and optimized software to minimize carbon footprint.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3>Sustainable Lifecycle</h3>
+                    <p>Promoting recycling, proper e-waste disposal, and extending device lifespan through upgrades and refurbishment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="section impact-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Environmental Impact</h2>
+                <p class="section-subtitle">Why green computing matters for our planet</p>
+            </div>
+            <div class="impact-grid">
+                <div class="impact-card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="impact-icon">
+                        <i class="fas fa-smog"></i>
+                    </div>
+                    <h3>Carbon Emissions</h3>
+                    <div class="impact-stat">2%</div>
+                    <p>IT sector contributes to global CO₂ emissions</p>
+                </div>
+                <div class="impact-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="impact-icon">
+                        <i class="fas fa-trash"></i>
+                    </div>
+                    <h3>E-Waste Generated</h3>
+                    <div class="impact-stat">50M</div>
+                    <p>Tons of electronic waste annually</p>
+                </div>
+                <div class="impact-card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="impact-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3>Energy Consumption</h3>
+                    <div class="impact-stat">10%</div>
+                    <p>Of global electricity used by IT</p>
+                </div>
+                <div class="impact-card" data-aos="flip-left" data-aos-delay="400">
+                    <div class="impact-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Water Usage</h3>
+                    <div class="impact-stat">1.7B</div>
+                    <p>Gallons used by data centers yearly</p>
+                </div>
+            </div>
+            
+            <!-- Green Practices -->
+            <div class="practices-section" data-aos="fade-up">
+                <h3 class="practices-title">Key Green Computing Practices</h3>
+                <div class="practices-grid">
+                    <div class="practice-item" data-aos="zoom-in" data-aos-delay="100">
+                        <i class="fas fa-power-off"></i>
+                        <div>
+                            <h4>Power Management</h4>
+                            <p>Enable sleep modes and shutdown when not in use</p>
+                        </div>
+                    </div>
+                    <div class="practice-item" data-aos="zoom-in" data-aos-delay="200">
+                        <i class="fas fa-cloud"></i>
+                        <div>
+                            <h4>Virtualization</h4>
+                            <p>Use cloud computing and virtual machines efficiently</p>
+                        </div>
+                    </div>
+                    <div class="practice-item" data-aos="zoom-in" data-aos-delay="300">
+                        <i class="fas fa-file-alt"></i>
+                        <div>
+                            <h4>Paperless Operations</h4>
+                            <p>Digital documentation and reduced printing</p>
+                        </div>
+                    </div>
+                    <div class="practice-item" data-aos="zoom-in" data-aos-delay="400">
+                        <i class="fas fa-tools"></i>
+                        <div>
+                            <h4>Device Maintenance</h4>
+                            <p>Regular updates and extending hardware lifespan</p>
+                        </div>
+                    </div>
+                    <div class="practice-item" data-aos="zoom-in" data-aos-delay="500">
+                        <i class="fas fa-certificate"></i>
+                        <div>
+                            <h4>Energy Star Devices</h4>
+                            <p>Choose certified energy-efficient equipment</p>
+                        </div>
+                    </div>
+                    <div class="practice-item" data-aos="zoom-in" data-aos-delay="600">
+                        <i class="fas fa-sync"></i>
+                        <div>
+                            <h4>Proper Recycling</h4>
+                            <p>Responsible disposal and recycling of e-waste</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Survey Section -->
+    <section id="survey" class="section survey-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Take Our Survey</h2>
+                <p class="section-subtitle">Help us understand current green computing practices and contribute to research</p>
+            </div>
+            <div class="survey-container" data-aos="fade-up" data-aos-delay="200">
+                <!-- Google Form Embed -->
+                <div class="google-form-container">
+                    <iframe 
+                        src="https://forms.gle/Rx6xpH3eKH3TgidD7" 
+                        width="100%" 
+                        height="2200" 
+                        frameborder="0" 
+                        marginheight="0" 
+                        marginwidth="0">
+                        Loading…
+                    </iframe>
+                </div>
+                
+                <div class="form-info">
+                    <p><i class="fas fa-info-circle"></i> Fill out the form above to contribute to our green computing research. Your responses will be displayed in the Results section below.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="section results-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Survey Results</h2>
+                <p class="section-subtitle">Real-time insights from our community responses</p>
+                <button class="btn btn-primary" onclick="refreshResults()" style="margin-top: 20px;">
+                    <i class="fas fa-sync-alt"></i>
+                    Refresh Data
+                </button>
+            </div>
+            
+            <div class="results-grid" id="resultsGrid">
+                <div class="loading-message">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <p>Loading survey results...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">Get in touch with our research team</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Project Information</h3>
+                    <p class="contact-description">
+                        This research project is conducted as part of our college field study to understand 
+                        and promote green computing practices in academic and professional environments.
+                    </p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <i class="fas fa-university"></i>
+                            <div>
+                                <h4>Institution</h4>
+                                <p>College Field Research Project</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>greencomputing@research.edu</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Research Team</h4>
+                                <p>Environmental Computing Division</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-container" data-aos="fade-left">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="contactName">Your Name</label>
+                            <input type="text" id="contactName" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Your Email</label>
+                            <input type="email" id="contactEmail" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subject</label>
+                            <input type="text" id="contactSubject" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-leaf"></i> Green Computing</h3>
+                    <p>A college research initiative dedicated to promoting sustainable IT practices and environmental awareness in technology.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#impact">Impact</a></li>
+                        <li><a href="#survey">Survey</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#results">Results</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Stay Updated</h4>
+                    <p>Follow our research for the latest insights in green computing.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email" />
+                        <button class="btn btn-primary"><i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Green Computing Research Project. All rights reserved.</p>
+                <p>Built with <i class="fas fa-heart"></i> for a sustainable future</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
